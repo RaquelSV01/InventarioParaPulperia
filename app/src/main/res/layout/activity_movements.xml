@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Seleccione un Producto:" android:textStyle="bold" android:textSize="16sp"/>
+    <Spinner android:id="@+id/spProducts" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:layout_marginBottom="16dp"/>
+
+    <EditText android:id="@+id/etQty" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cantidad de unidades" android:inputType="number" />
+    <EditText android:id="@+id/etNotes" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Notas o comentarios (Opcional)" android:inputType="text" />
+
+    <RadioGroup android:id="@+id/rgType" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginVertical="16dp" android:gravity="center_horizontal">
+        <RadioButton android:id="@+id/rbInput" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ENTRADA (+)" android:checked="true" android:textColor="#2E7D32" android:textStyle="bold" android:layout_marginEnd="30dp"/>
+        <RadioButton android:id="@+id/rbOutput" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SALIDA (-)" android:textColor="#C62828" android:textStyle="bold"/>
+    </RadioGroup>
+
+    <Button android:id="@+id/btnRegister" android:layout_width="match_parent" android:layout_height="55dp" android:text="Procesar Transacción" android:backgroundTint="#1565C0" />
+</LinearLayout>

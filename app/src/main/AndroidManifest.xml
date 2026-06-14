@@ -20,6 +20,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".ui.CrudActivity" android:exported="false" />
+        <activity android:name=".ui.MovementsActivity" android:exported="false" />
+        <activity android:name=".ui.SummaryActivity" android:exported="false" />
     </application>
 
 </manifest>
